@@ -43,6 +43,8 @@ Run the application before launching CS2. By default, the listener searches for 
 
 The example prints the observed player's name and both balances whenever their money changes. While spectating, that player can be the teammate you are watching.
 
+For more documentation, check out the [wiki](https://github.com/RequiemB/cs2-gsi/wiki).
+
 ## Examples
 
 - [Player economy](examples/player_economy.cpp) logs changes to the observed player's balance.
